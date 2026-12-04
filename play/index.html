@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; data: blob:; media-src &#39;self&#39; blob: data:; connect-src &#39;self&#39; https://*.workers.dev; font-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39; mailto:; worker-src &#39;self&#39; blob:; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Play · Brains That Grow</title>
+<meta name="description" content="Open the Brains That Grow learning space: languages, math, coding, life skills and games. Works in VR headsets, phones, tablets and laptops — free, no install.">
+<link rel="canonical" href="https://brainsthatgrow.com/play/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>html,body{color:#fff;background:#0b1026;height:100%;margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Noto Sans,Ubuntu,Cantarell,Helvetica Neue,Arial,sans-serif;overflow:hidden}#stage{position:fixed;top:0;bottom:0;left:0;right:0}.bar{padding:10px 12px;padding-top:max(10px,env(safe-area-inset-top));z-index:5;pointer-events:none;background:linear-gradient(#0b1026cc,#0b102600);align-items:center;gap:8px;display:flex;position:fixed;top:0;left:0;right:0}.bar>*{pointer-events:auto}.bar a,.bar button{color:#fff;cursor:pointer;background:#ffffff1f;border:1px solid #fff3;border-radius:999px;min-height:40px;padding:8px 14px;font:600 15px system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Noto Sans,Ubuntu,Cantarell,Helvetica Neue;text-decoration:none}.bar button:focus-visible{outline-offset:2px;outline:3px solid #ffd166}.bar a:focus-visible{outline-offset:2px;outline:3px solid #ffd166}#gate button:focus-visible{outline-offset:2px;outline:3px solid #ffd166}#title{white-space:nowrap;text-overflow:ellipsis;flex:1;font-size:16px;font-weight:700;overflow:hidden}#vr{background:#2d7ff9;border-color:#2d7ff9}#gate{z-index:10;text-align:center;background:radial-gradient(circle at 50% 40%,#2a2f6b,#0b1026 70%);place-items:center;padding:24px;display:grid;position:fixed;top:0;bottom:0;left:0;right:0}#gate h1{margin:0 0 8px;font-size:clamp(28px,6vw,48px)}#gate p{opacity:.85;max-width:520px;margin:0 auto 20px;line-height:1.5}#gate button{color:#14213d;cursor:pointer;background:#ffbe0b;border:0;border-radius:999px;padding:16px 34px;font:700 20px system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Noto Sans,Ubuntu,Cantarell,Helvetica Neue}#toast{z-index:20;background:#14213d;border:1px solid #fff3;border-radius:14px;max-width:90vw;padding:12px 18px;font-size:16px;position:fixed;bottom:24px;left:50%;transform:translate(-50%)}#age{z-index:30;background:#000a;place-items:center;display:grid;position:fixed;top:0;bottom:0;left:0;right:0}#age .card{color:#14213d;text-align:center;background:#fff;border-radius:18px;max-width:360px;padding:24px}#age select,#age button{border-radius:10px;margin:6px;padding:10px 14px;font:600 18px system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Noto Sans,Ubuntu,Cantarell,Helvetica Neue}#age button{color:#fff;cursor:pointer;background:#2d7ff9;border:0}#age #age-skip{color:#14213d;background:#e9eef5}[hidden]{display:none!important}</style>
+  <script type="module" crossorigin src="/assets/play-DyT5n2kJ.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-P2Xu9kJm.js">
+  <link rel="modulepreload" crossorigin href="/assets/three.core-DSrHsnE-.js">
+  <link rel="modulepreload" crossorigin href="/assets/three.module-BncKn-r0.js">
+  <link rel="modulepreload" crossorigin href="/assets/ui-DujXv7Hi.js">
+  <link rel="modulepreload" crossorigin href="/assets/bot-CToVz2rx.js">
+  <link rel="modulepreload" crossorigin href="/assets/registry-DPtdBuMD.js">
+</head>
+<body>
+<div id="stage" aria-label="3D learning space"></div>
+<nav class="bar" aria-label="Player controls">
+  <a href="/" aria-label="Back to Brains That Grow home">← Home</a>
+  <button id="lobby" hidden>🏠 Lobby</button>
+  <span id="title">Lobby</span>
+  <button id="mute" aria-label="Mute or unmute voice">🔊</button>
+  <button id="vr" hidden>Enter VR</button>
+</nav>
+<div id="gate">
+  <div>
+    <h1>🚀 Brains That Grow</h1>
+    <p>Learn by doing — in a VR headset, on a phone, tablet or laptop. Tap tiles to choose, drag to look around. In VR: poke with your finger or pinch to point.</p>
+    <button id="start">Start learning</button>
+  </div>
+</div>
+<div id="age" hidden role="dialog" aria-modal="true" aria-labelledby="age-h">
+  <div class="card">
+    <h2 id="age-h">What year were you born?</h2>
+    <select id="age-year" aria-label="Birth year"></select><br>
+    <button id="age-ok">Continue</button><button id="age-skip">Not now</button>
+    <p style="font-size:13px;opacity:.75">Saved only on this device. <a href="/parents/">Parents: how we protect kids</a></p>
+  </div>
+</div>
+<div id="toast" hidden role="status" aria-live="polite"></div>
+</body>
+</html>
